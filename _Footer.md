@@ -1,0 +1,1 @@
+[`opytimark`](https://github.com/gugarosa/opytimark)© Copyright 2020 – Licensed by [GPL-3.0](https://github.com/gugarosa/opytimark/blob/master/LICENSE)
