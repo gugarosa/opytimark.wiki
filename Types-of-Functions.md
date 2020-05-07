@@ -1,1 +1,1 @@
-Please refer to our documentation for more information: [opytimark.readthedocs.io](https://opytimark.readthedocs.io)
+Please refer to our documentation for more information: [opytimark.readthedocs.io](https://opytimark.readthedocs.io).
