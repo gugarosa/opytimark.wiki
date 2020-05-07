@@ -1,5 +1,2 @@
 ## Markers
- * Add more pre-defined benchmarking functions.
-
-## Tests
- * Implement every possible test.
+ * Add 2-dimensional benchmarking functions.
