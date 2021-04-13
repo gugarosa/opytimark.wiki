@@ -9,3 +9,9 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * create_two_dimensional.py: How-to create 2-dimensional benchmarking functions;
  * create_three_dimensional.py: How-to create 3-dimensional benchmarking functions;
  * create_n_dimensional.py: How-to create n-dimensional benchmarking functions.
+
+### CEC-Based
+ * create_year_2005.py: CEC2005 benchmarking functions;
+ * create_year_2008.py: CEC2008 benchmarking functions;
+ * create_year_2010.py: CEC2010 benchmarking functions;
+ * create_year_2013.py: CEC2013 benchmarking functions.
